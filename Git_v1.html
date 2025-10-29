@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Coffee Time</title>
+        <meta charset="utf-8">
+        <style>
+            .t1{
+                color: red;
+                border: 5px;
+            }
+            h2{
+                color: green;
+            }
+            .mypara{
+                color: yellow; 
+            }
+            .dotted{
+                border-color:green ;
+                border: 5px;
+                border-style: dotted;
+            }
+            .GB{
+                border: 2px solid green;
+                width: 300px;
+                height:200px;
+            }
+            .list{
+                background-color: red;
+                padding: 20px;           
+            }
+            li{
+                background-color: #ee7969;
+                margin: 5px;
+            }
+            .Red{
+                width: 200px;
+                height: 200px;
+                background-color: red;
+                position: static;
+                display: inline-block;
+            }
+            .Green1{
+                width: 200px;
+                height: 200px;
+                background-color: green;
+                position: static;
+                display: inline-block;
+            }
+            .container{
+                border-style: dotted;
+                display: inline-block;
+            }
+            .Green2{
+                width: 200px;
+                height: 200px;
+                background-color: green;
+                position: relative;
+                top:20px;
+                left:20px;
+                display:inline-block
+            }
+            .container2{
+                border-style: dotted;
+                position: absolute;
+            }
+            .Green3{
+                width: 200px;
+                height: 200px;
+                background-color: green;
+                position: absolute;
+                top:20px;
+                left:20px;
+                display:inline-block
+            }
+
+            body{
+                background-color: grey;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <h1 class="t1">Coffee Time</h1>
+        <h2>to enjoy every sip<code></code></h2>
+        <div class="mypara">
+            <p>Freshly brewed happiness.</p>
+        </div>
+        <div class="mypara">
+            <p>Crafted with passion and love.</p>
+        </div>
+        <p class="dotted">
+            We make your mornings better 
+        </p>
+        <div class="GB">
+            <h3>About Us</h3>
+            <p>
+                At Coffee Time, we roast and brew the finest beans to serve you the perfect cup.
+            </p>
+            <p>
+                Every sip tells a story of flavor, aroma, and comfort.
+            </p>
+        </div>
+        <div class="list"><!--Lista-->
+            <h3>Our Menu</h3>
+            <ul>
+                <li>Espresso</li>
+                <li>Capuccino</li>
+                <li>Latte</li>
+                <li>Mocha</li>
+                <li>Cold Brew</li>
+            </ul>
+        </div>
+        <p>Position: Static</p>
+        <div class="container">
+            <div class="Red">Beans</div>
+            <div class="Green1">Cup</div>
+            <div class="Red">Steam</div>
+            <div class="Red">Aroma</div>
+        </div>
+         <p>Position: Relative</p>
+        <div class="container">
+            <div class="Red">Beans</div>
+            <div class="Green2">Cup</div>
+            <div class="Red">Steam</div>
+            <div class="Red">Aroma</div>
+        </div>
+         <p>Position: Absolute</p>
+        <div class="container2">
+            <div class="Red">Beans</div>
+            <div class="Green3">Cup</div>
+            <div class="Red">Steam</div>
+            <div class="Red">Aroma</div>
+        </div>
+    </body>
+</html>
